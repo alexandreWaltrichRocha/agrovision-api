@@ -10,3 +10,5 @@ pandas
 matplotlib
 scikit-learn
 seaborn
+pytest
+httpx
