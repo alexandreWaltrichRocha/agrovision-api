@@ -1,7 +1,29 @@
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
 .venv/
-datasets/
+env/
+
+# Datasets pesados (NÃO devem subir para o Git)
+datasets/raw/
+datasets/plantvillage/
+datasets/frutos/
 runs/
+*.zip
+
+# Ambientes / IDEs
 .ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Modelos de IA
+*.pt
+*.pth
+*.h5
+*.keras
+
+# Variáveis de ambiente
 .env
+
+# Logs
+*.log
