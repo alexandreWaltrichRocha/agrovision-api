@@ -1,0 +1,168 @@
+{
+ "info": {
+  "name": "AgroVision API",
+  "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+ },
+ "item": [
+  {
+   "name": "Classificar folha",
+   "request": {
+    "method": "POST",
+    "header": [],
+    "body": {
+     "mode": "formdata",
+     "formdata": [
+      {
+       "key": "imagem",
+       "type": "file",
+       "src": ""
+      }
+     ]
+    },
+    "url": {
+     "raw": "http://127.0.0.1:8000/classificar-folha",
+     "host": [
+      "127.0.0.1"
+     ],
+     "port": "8000",
+     "path": [
+      "classificar-folha"
+     ],
+     "query": []
+    }
+   }
+  },
+  {
+   "name": "Detectar fruto v8",
+   "request": {
+    "method": "POST",
+    "header": [],
+    "body": {
+     "mode": "formdata",
+     "formdata": [
+      {
+       "key": "imagem",
+       "type": "file",
+       "src": ""
+      }
+     ]
+    },
+    "url": {
+     "raw": "http://127.0.0.1:8000/detectar-fruto?modelo=v8",
+     "host": [
+      "127.0.0.1"
+     ],
+     "port": "8000",
+     "path": [
+      "detectar-fruto"
+     ],
+     "query": [
+      {
+       "key": "modelo",
+       "value": "v8"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "Detectar fruto v9",
+   "request": {
+    "method": "POST",
+    "header": [],
+    "body": {
+     "mode": "formdata",
+     "formdata": [
+      {
+       "key": "imagem",
+       "type": "file",
+       "src": ""
+      }
+     ]
+    },
+    "url": {
+     "raw": "http://127.0.0.1:8000/detectar-fruto?modelo=v9",
+     "host": [
+      "127.0.0.1"
+     ],
+     "port": "8000",
+     "path": [
+      "detectar-fruto"
+     ],
+     "query": [
+      {
+       "key": "modelo",
+       "value": "v9"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "Detectar fruto v11",
+   "request": {
+    "method": "POST",
+    "header": [],
+    "body": {
+     "mode": "formdata",
+     "formdata": [
+      {
+       "key": "imagem",
+       "type": "file",
+       "src": ""
+      }
+     ]
+    },
+    "url": {
+     "raw": "http://127.0.0.1:8000/detectar-fruto?modelo=v11",
+     "host": [
+      "127.0.0.1"
+     ],
+     "port": "8000",
+     "path": [
+      "detectar-fruto"
+     ],
+     "query": [
+      {
+       "key": "modelo",
+       "value": "v11"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "Erro: modelo inv\u00e1lido",
+   "request": {
+    "method": "POST",
+    "header": [],
+    "body": {
+     "mode": "formdata",
+     "formdata": [
+      {
+       "key": "imagem",
+       "type": "file",
+       "src": ""
+      }
+     ]
+    },
+    "url": {
+     "raw": "http://127.0.0.1:8000/detectar-fruto?modelo=v7",
+     "host": [
+      "127.0.0.1"
+     ],
+     "port": "8000",
+     "path": [
+      "detectar-fruto"
+     ],
+     "query": [
+      {
+       "key": "modelo",
+       "value": "v7"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
