@@ -3,9 +3,9 @@ Sistema de Visão Computacional para Agricultura de Precisão utilizando Intelig
 
 O AgroVision combina uma CNN treinada do zero para classificação de doenças em folhas com modelos YOLO (v8, v9 e v11) para detecção de frutos, fornecendo uma API REST pronta para integração com aplicações web, mobile, drones e sistemas agrícolas.
 
-🎥 Vídeo de Demonstração: (adicione o link)
+🎥 Vídeo de Demonstração: https://drive.google.com/file/d/1lNCRtOousBXQVUfb3bdaDgWFUoFQOnnW/view?usp=sharing
 
-📋 Trello do Projeto: (adicione o link)
+📋 Trello do Projeto: https://trello.com/b/eTkGwKTI/agrovision
 
 🚀 Destaques do Projeto
 ✅ CNN para classificação de doenças em folhas
